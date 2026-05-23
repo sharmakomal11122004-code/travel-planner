@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TravelAI Planner</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+  <h1>✈ TravelAI</h1>
+
+  <ul>
+    <li>Home</li>
+    <li>Trips</li>
+    <li>Hotels</li>
+    <li>Food</li>
+  </ul>
+
+  <button onclick="toggleDarkMode()">
+    🌙
+  </button>
+
+</nav>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+  <div class="hero-text">
+
+    <h2>Plan Your Dream India Trip</h2>
+
+    <p>
+      Smart travel recommendations based on your budget
+    </p>
+
+    <input
+      type="number"
+      id="budget"
+      placeholder="Enter Your Budget ₹"
+    >
+
+    <button onclick="recommendTrip()">
+      Find My Trip
+    </button>
+
+  </div>
+
+</section>
+
+<!-- RECOMMENDATION -->
+
+<div id="recommendation" class="recommend-box"></div>
+
+<!-- DESTINATIONS -->
+
+<section class="places">
+
+  <!-- MANALI -->
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb">
+
+    <div class="content">
+      <h2>Manali</h2>
+      <p>Snow & Adventure</p>
+
+      <button onclick="showDetails('manali')">
+        Explore
+      </button>
+    </div>
+  </div>
+
+  <!-- SHIMLA -->
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+
+    <div class="content">
+      <h2>Shimla</h2>
+      <p>Peaceful Hills</p>
+
+      <button onclick="showDetails('shimla')">
+        Explore
+      </button>
+    </div>
+  </div>
+
+  <!-- LADAKH -->
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963">
+
+    <div class="content">
+      <h2>Ladakh</h2>
+      <p>Bike & Mountain Trips</p>
+
+      <button onclick="showDetails('ladakh')">
+        Explore
+      </button>
+    </div>
+  </div>
+
+  <!-- GOA -->
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2">
+
+    <div class="content">
+      <h2>Goa</h2>
+      <p>Beach & Nightlife</p>
+
+      <button onclick="showDetails('goa')">
+        Explore
+      </button>
+    </div>
+  </div>
+
+  <!-- UDAIPUR -->
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1477587458883-47145ed94245">
+
+    <div class="content">
+      <h2>Udaipur</h2>
+      <p>Lakes & Royal Palaces</p>
+
+      <button onclick="showDetails('udaipur')">
+        Explore
+      </button>
+    </div>
+  </div>
+
+  <!-- KERALA -->
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1587922546307-776227941871">
+
+    <div class="content">
+      <h2>Kerala</h2>
+      <p>Backwaters & Nature</p>
+
+      <button onclick="showDetails('kerala')">
+        Explore
+      </button>
+    </div>
+  </div>
+
+  <!-- MCLEOD GANJ -->
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1548013146-72479768bada">
+
+    <div class="content">
+      <h2>McLeod Ganj</h2>
+      <p>Tibetan Culture</p>
+
+      <button onclick="showDetails('mcleod')">
+        Explore
+      </button>
+    </div>
+  </div>
+
+  <!-- KASHMIR -->
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1605640840605-14ac1855827b">
+
+    <div class="content">
+      <h2>Kashmir</h2>
+      <p>Paradise On Earth</p>
+
+      <button onclick="showDetails('kashmir')">
+        Explore
+      </button>
+    </div>
+  </div>
+
+</section>
+
+<!-- DETAILS -->
+
+<div id="details" class="details-box"></div>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <h2>TravelAI Planner</h2>
+
+  <p>
+    Made with ❤️ by komal
+  </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
